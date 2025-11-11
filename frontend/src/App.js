@@ -59,6 +59,7 @@ function App() {
     localStorage.removeItem('token');
     setUser(null);
     toast.success('Logged out successfully');
+    window.location.href = '/';
   };
 
   if (loading) {
